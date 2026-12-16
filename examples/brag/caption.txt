@@ -1,0 +1,7 @@
+A website and a folder of phone clips in, finished videos out. spotlight made a launch video for BudTech from its live site (switching it to Arabic through its own menu), and a promo for Mahoor Coffee from 12 of the owner's phone clips, with a Persian cut from the same timeline. Both are shared with their owners' permission. Every render is measured and reviewed by a critic before anyone sees it.
+
+spotlight is a skill for AI coding agents, tested on Claude Code, Codex CLI and Hermes Agent: github.com/AmirSbss/spotlight
+
+Music by Sascha Ende at ende.app (CC BY 4.0)
+
+#AIagents #video #opensource
